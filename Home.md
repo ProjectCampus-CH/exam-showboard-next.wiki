@@ -6,9 +6,9 @@
 如果您要进一步了解本软件，您可以继续阅读本文档。  
 ## 目录
 本文档包含以下部分：
-- [使用帮助](https://github.com/ProjectCampus-CH/exam-showboard-next/wiki/%E5%AE%89%E8%A3%85%E4%B8%8E%E5%BC%80%E5%A7%8B)(了解本应用的基本使用方法。)
-  - 
-- [集控](https://github.com/ProjectCampus-CH/exam-showboard-next/wiki/%E9%9B%86%E6%8E%A7)(关于集控的帮助，以及手动编辑集控文件的教程。)
-  - 
+ - [使用说明](https://github.com/ProjectCampus-CH/exam-showboard-next/wiki/%E5%AE%89%E8%A3%85%E4%B8%8E%E5%BC%80%E5%A7%8B)(了解本应用的基本使用方法。)   
+ - [安装与开始](https://github.com/ProjectCampus-CH/exam-showboard-next/wiki/%E5%AE%89%E8%A3%85%E4%B8%8E%E5%BC%80%E5%A7%8B)
+ - [集控](https://github.com/ProjectCampus-CH/exam-showboard-next/wiki/%E9%9B%86%E6%8E%A7)(关于集控的帮助，以及手动编辑集控文件的教程。)
+   
 
-[点我开始](https://github.com/ProjectCampus-CH/exam-showboard-next/wiki/%E4%B8%BB%E9%A1%B5)阅读文档
+[点我开始](https://github.com/ProjectCampus-CH/exam-showboard-next/wiki/%E5%AE%89%E8%A3%85%E4%B8%8E%E5%BC%80%E5%A7%8B)阅读文档
